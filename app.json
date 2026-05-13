@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "BricVest Investor",
+    "slug": "bricvest-investor",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "bricvest",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bricvest.investor"
+    },
+    "android": {
+      "package": "com.bricvest.investor",
+      "adaptiveIcon": {
+        "backgroundColor": "#4C1D95"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-font"],
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c8c3e8a7-05bf-426b-a94c-0910d4a9acc9"
+      }
+    }
+  }
+}
